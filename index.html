@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>fourth monthly exam</title>
+  </head>
+  <body>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        max-width: 1000px;
+        margin: 0 auto;
+        font-size: 2rem;
+        line-height: 1.5;
+        background-color: azure;
+        min-height: 1600px;
+      }
+      .counter-board {
+        display: flex;
+        gap: 10px;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 2rem;
+        border-radius: 2rem;
+        box-shadow: #1e1e1e;
+        background-color: white;
+        margin-bottom: 3rem;
+      }
+      .users-board {
+        display: flex;
+        gap: 10px;
+        flex-direction: column;
+        /* justify-content: flex-start; */
+        align-items: center;
+        align-content: flex-end;
+        padding: 2rem;
+        border-radius: 2rem;
+        box-shadow: #1e1e1e;
+        background-color: white;
+        margin-bottom: 3rem;
+      }
+
+      .btn,
+      .reset-btn,
+      .usersBtn {
+        background-color: rgb(20, 7, 203);
+        color: aliceblue;
+        border-radius: 0.6rem;
+        border: none;
+        padding: 1rem;
+        text-align: center;
+        font-size: 1rem;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: 600;
+      }
+      .btn:hover,
+      .reset-btn:hover,
+      .usersBtn:hover {
+        cursor: pointer;
+        background-color: rgb(8, 148, 229);
+      }
+
+      #counter {
+        text-align: center;
+        font-weight: bolder;
+        font-size: 4rem;
+        font-family: Arial, Helvetica, sans-serif;
+        color: #1e1e1e;
+      }
+      .counter-heading {
+        font-size: 3rem;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+      }
+    </style>
+    <div class="main-layout">
+      <div class="heading"><h1>Student Dashboard</h1></div>
+      <div class="counter-board">
+        <h2 class="counter-heading">Counter</h2>
+        <p id="counter">0</p>
+        <div class="btns">
+          <button class="btn" id="decreaseQty">-</button>
+          <button class="reset-btn" id="reset">Reset</button>
+          <button class="btn" id="increaseQty">+</button>
+        </div>
+      </div>
+      <div class="users-board">
+        <h2 class="users">Users</h2>
+        <button id="usersBtn" class="usersBtn">Load Users</button>
+        <div id="output"></div>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
